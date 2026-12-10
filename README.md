@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-github.webp"
+  <img src="banner-jd-matas.webp"
        width="100%"
        alt="Banner JD-MATAS">
 </p>
