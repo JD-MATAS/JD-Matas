@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="banner-github.webp" width="100%" alt="Banner JD-MATAS">
+  <img src="./banner-github.webp"
+       width="100%"
+       alt="Banner JD-MATAS">
 </p>
 # Olá! Eu sou JD-MATAS 👋
 
